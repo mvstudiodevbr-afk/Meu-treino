@@ -76,6 +76,7 @@ jobs:
           name: meu-treino-release-aab
           path: build/app/outputs/bundle/release/app-release.aab
           if-no-files-found: error
+          retention-days: 2
 
       - name: Mostrar SHA-1 da assinatura do APK
         run: |
@@ -94,6 +95,7 @@ jobs:
           name: meu-treino-projeto-fonte
           path: Meu_Treino_projeto.zip
           if-no-files-found: error
+          retention-days: 2
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
@@ -101,3 +103,4 @@ jobs:
           name: meu-treino-release-apk
           path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
+          retention-days: 2
