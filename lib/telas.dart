@@ -59,7 +59,7 @@ final estiloPrimario = FilledButton.styleFrom(
   foregroundColor: Colors.white,
   minimumSize: const Size.fromHeight(56),
   shape: const StadiumBorder(),
-  textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+  textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.w500),
 );
 /// Contorno bem fino e branco, igual à borda dos cartões.
 final estiloContornoFino = OutlinedButton.styleFrom(
@@ -67,7 +67,7 @@ final estiloContornoFino = OutlinedButton.styleFrom(
   side: BorderSide(color: Colors.white.withOpacity(0.35), width: 1),
   shape: const StadiumBorder(),
   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 14),
-  textStyle: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
+  textStyle: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500),
 );
 
 /// Contorno leve, menor e com fonte pequena (botões secundários discretos).
@@ -78,7 +78,7 @@ final estiloContornoMini = OutlinedButton.styleFrom(
   minimumSize: const Size(0, 34),
   tapTargetSize: MaterialTapTargetSize.shrinkWrap,
   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-  textStyle: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w600),
+  textStyle: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w500),
 );
 
 final estiloContorno = OutlinedButton.styleFrom(
@@ -86,7 +86,7 @@ final estiloContorno = OutlinedButton.styleFrom(
   minimumSize: const Size.fromHeight(56),
   shape: const StadiumBorder(),
   side: const BorderSide(color: kAzul, width: 0.9),
-  textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+  textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.w500),
 );
 
 /// Cartão de ação (ícone em quadrado azul, título, subtítulo e seta).

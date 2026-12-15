@@ -1,7 +1,7 @@
 name: treino_app
 description: Meu treino - Fase 2
 publish_to: none
-version: 1.14.80+119
+version: 1.14.81+120
 environment:
   sdk: '>=3.3.0 <4.0.0'
 dependencies:
@@ -121,6 +121,16 @@ flutter:
     - assets/videos/barbell-underhand-bent-over-row.mp4
     - assets/videos/pulldown-corda.mp4
     - assets/videos/dumbbell-incline-row.mp4
+    - assets/videos/cable-one-arm-curl.mp4
+    - assets/videos/rosca-concentrada.mp4
+    - assets/videos/ez-barbell-biceps-curl.mp4
+    - assets/videos/barbell-lunge.mp4
+    - assets/videos/dumbbell-stiff-leg-deadlift.mp4
+    - assets/videos/triceps-banco.mp4
+    - assets/videos/triceps-frances-polia.mp4
+    - assets/videos/remada-articulada.mp4
+    - assets/videos/supino-declinado-maq.mp4
+    - assets/videos/dumbbell-bar-grip-sumo-squat.mp4
     - assets/nutri/
     - assets/nutricao.json
     # Creato Display em .b64 (carregada em runtime, ver lib/fonte_creato.dart)
