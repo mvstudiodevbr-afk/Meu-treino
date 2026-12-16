@@ -1,7 +1,7 @@
 name: treino_app
 description: Meu treino - Fase 2
 publish_to: none
-version: 1.14.82+121
+version: 1.14.83+122
 environment:
   sdk: '>=3.3.0 <4.0.0'
 dependencies:
@@ -133,6 +133,9 @@ flutter:
     - assets/videos/dumbbell-bar-grip-sumo-squat.mp4
     - assets/videos/elev-lateral-maq.mp4
     - assets/videos/crucifixo-inverso-halter.mp4
+    - assets/videos/elev-frontal-halter.mp4
+    - assets/videos/cable-standing-one-arm-triceps-extension.mp4
+    - assets/videos/dumbbell-squat.mp4
     - assets/nutri/
     - assets/nutricao.json
     # Creato Display em .b64 (carregada em runtime, ver lib/fonte_creato.dart)
